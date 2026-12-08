@@ -1,0 +1,21 @@
+# Python 3.11 or 3.12 recommended
+pandas>=2.2,<4
+SQLAlchemy>=2.0,<3
+pyodbc>=5.1,<6
+python-dotenv>=1.0,<2
+requests>=2.32,<3
+pypdf>=5,<7
+python-docx>=1.1,<2
+pinecone>=6,<8
+langchain-core>=0.3,<2
+langchain-community>=0.3,<1
+langchain-text-splitters>=0.3,<2
+langchain-pinecone>=0.2,<1
+langchain-huggingface>=0.1,<2
+sentence-transformers>=3,<7
+langchain-openai>=0.3,<2
+langchain-ollama>=0.2,<2
+langchain-aws>=0.2,<2
+langgraph>=0.2,<2
+streamlit>=1.40,<2
+sqlglot>=26,<30

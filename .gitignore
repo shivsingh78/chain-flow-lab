@@ -1,0 +1,29 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.aws/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local datasets and databases
+data/source/*.csv
+*.bak
+*.mdf
+*.ldf
+
+# Development tools
+.codex/
+.agents/
+.vscode/
+
+# Logs and temporary files
+*.log
+*.tmp

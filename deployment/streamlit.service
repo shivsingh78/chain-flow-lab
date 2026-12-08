@@ -1,0 +1,15 @@
+[Unit]
+Description=Cold Chain FDE Streamlit Learning Console
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/cold-chain-fde-learning-lab
+EnvironmentFile=/home/ubuntu/cold-chain-fde-learning-lab/.env
+ExecStart=/home/ubuntu/cold-chain-fde-learning-lab/.venv/bin/streamlit run src/ui.py --server.port=8501 --server.address=0.0.0.0 --server.headless=true
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
